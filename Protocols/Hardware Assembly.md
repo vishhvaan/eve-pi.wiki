@@ -117,7 +117,7 @@ The vials that are used during experiments need to be modified so that
 they can accept media and the drug solution and eject waste during the
 experiment. There are four tubes connected to each vial. Each tube is
 meant for a specific task and are distinguished from each other by their
-heights **(figure 1)**. This is crucial, as there are specific reasons
+heights. This is crucial, as there are specific reasons
 each tube has a different height. Below the cap, the tube meant to
 remove waste is longer so that it is able to come in contact with the
 surface of the culture media. The tubes for media and drug injection are
