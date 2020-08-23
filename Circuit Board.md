@@ -1,4 +1,6 @@
-![Light show](pcb.gif)
+<p align="center">
+  <img alt="Light Show" src="pcb.gif">
+</p>
 
 Schematic and PCB files can be found on the project’s GitHub
 (https://github.com/vishhvaan/eve-pi). Surface-mounted components
