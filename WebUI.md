@@ -71,3 +71,5 @@ of all the data while the other tabs (Pumps, Drug Concentration,
 Threads, and others) provide focused comparisons of specific data types.
 Users can select specific culture vials to compare in the second row of
 tabs.
+
+![Web Interface](WebInterface.png)
