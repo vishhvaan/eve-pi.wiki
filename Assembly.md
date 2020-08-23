@@ -1,4 +1,4 @@
-![Hardware Components](https://i.ibb.co/p4R66hk/Pictures.png)
+![Hardware Components](eve-hw.png)
 
 Electrical connections between components can be made with solder or
 with heat shrink tubing. The components needed to solder (soldering
