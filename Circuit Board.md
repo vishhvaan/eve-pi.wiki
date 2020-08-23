@@ -1,3 +1,5 @@
+![Light show](https://i.ibb.co/4FHq2Yg/pcb.gif)
+
 Schematic and PCB files can be found on the project’s GitHub
 (https://github.com/vishhvaan/eve-pi). Surface-mounted components
 including integrated circuits, resistors, diodes, and others can be

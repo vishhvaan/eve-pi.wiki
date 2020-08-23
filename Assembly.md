@@ -1,3 +1,5 @@
+![Hardware Components](https://i.ibb.co/p4R66hk/Pictures.png)
+
 Electrical connections between components can be made with solder or
 with heat shrink tubing. The components needed to solder (soldering
 iron, solder, etc.) are not included in the parts list can be easily
