@@ -9,6 +9,8 @@ system are as follows. These steps are influenced in many aspects by the
 work done by Toprak *et al.* . For an experiment done in triplicate,
 repeat the steps detailed three times.
 
+## Pump Assembly
+
 1.  Label a set of three pumps with “Media”, “Drugs”, and “Waste” (one
     label per pump)
 
@@ -48,9 +50,7 @@ repeat the steps detailed three times.
 14. Label the end of the wires with the pumps function (e.g. media,
     drug, or waste).
 
-Figure [\[fig2\]](#fig2)b shows the wires solders to the pumps.
-Figure [\[fig2\]](#fig2)c shows the large and small silicone tubes
-attached to each other with leur locks.
+## Diode Assembly
 
 1.  Obtain a LED and photodiode.
 
@@ -67,7 +67,9 @@ attached to each other with leur locks.
 
 <!-- end list -->
 
-1.  Place one spots glue at the center of the axle of the fan.
+## Fan Assembly
+
+1.  Place one spot glue at the center of the axle of the fan.
 
 2.  Place the 3D printed fan spacer on the superglue and apply pressure
     so that the spacer is flat.
@@ -85,11 +87,9 @@ attached to each other with leur locks.
 
 7.  Allow the fan to dry for three hours before use.
 
-The final product of the assembly is shown in
-figure [\[fig2\]](#fig2)a.  
+## Combine the prepared fan with the 3D printed components.
 
-1.  3D print the vial holder, the base, and the caps
-    (Fig [\[fig2\]](#fig2)h).
+1.  3D print the vial holder, the base, and the caps.
     
       - 3d printer settings:
         
@@ -131,11 +131,13 @@ figure [\[fig2\]](#fig2)a.
     notches on the diode holes.
 
 10. Cover the diode holes with the 3D printed caps. Ensure a secure fit
-    by pressing down the cap firmly (Fig [\[fig2\]](#fig2)h).
+    by pressing down the cap firmly.
 
 The vials that are used during experiments need to be modified so that
 they can accept media and the drug solution and eject waste during the
 experiment. Steps to modify the vials for experiments are as follows:
+
+## Vial Assembly
 
 1.  Cut a 7.5 cm piece of the small silicone tubing.
 
@@ -168,19 +170,19 @@ experiment. Steps to modify the vials for experiments are as follows:
 9.  Push the female leur over the tapered end of a syringe filter.
 
 There are four tubes connected to each vial. Each tube is meant for a
-specific task and are distinguished from each other by their heights as
-seen in figure [\[fig2\]](#fig2)e which shows 3 modified vials. The
-height differences of the PEEK tubes are important. As seen in the
-figure, the longest PEEK tubes extend into the surface of media so that
+specific task and are distinguished from each other by their heights. The
+height differences of the PEEK tubes are important. The longest PEEK tubes extend into the surface of media so that
 it is able to remove waste from the culture. The shorter PEEK tubes are
 near the cap and are far from the surface of the culture to prevent
 contamination. The PEEK tubes connected to the air filter is the
 shortest so that it does not interact with the solutions pumped into the
-vial. In the figure, this tube is connected to the small silicone tubes.
+vial.
 
 Reservoirs of media and other liquids (for sanitation of the silicone
 tubes) also need to be made. These need to interface with the tubes from
 the pumps. Perform the following steps to create one reservoir:
+
+## Reservoir Assembly
 
 1.  Obtain a 500 mL beaker with cap
 
@@ -196,7 +198,7 @@ the pumps. Perform the following steps to create one reservoir:
     the beaker.
 
 6.  Apply silicone sealant to both sides of the cap to secure the
-    silicone tube (Figure [\[fig2\]](#fig2)i).
+    silicone tube.
 
 7.  Repeat the previous two steps for each of the 45 cm silicone tubes.
 
